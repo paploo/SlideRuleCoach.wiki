@@ -6,5 +6,4 @@ If you came looking for instructions, please see the [[Manual]].
 
 If you came looking for support, please see the [[Support]] section.
 
-Developers are encouraged to look at the source code in the source repository.
-
+Developers are encouraged to look at the source code in the [[source repository|https://github.com/paploo/SlideRuleCoach]].
