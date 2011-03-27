@@ -4,3 +4,5 @@ SlideRuleCoach Wiki Manual
 - [[Answer Statistics]]
 - [[Setting Difficulty]]
 - [[Further Reading]]
+
+Go [[Home]]
