@@ -5,4 +5,5 @@ SlideRuleCoach Wiki Manual
 - [[Setting Difficulty]]
 - [[Further Reading]]
 
-Go [[Home]]
+***
+[[Home]] | [[Manual]] | [[Support]]
