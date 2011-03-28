@@ -1,7 +1,7 @@
 SlideRuleCoach Wiki Manual
 
 - [[Slide Rule Course]]
-- [[Taking an Exam]]
+- [[Taking An Exam]]
 - [[Answer Statistics]]
 - [[Setting Difficulty]]
 
